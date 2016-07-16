@@ -1,4 +1,3 @@
-<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
 # Week1
 Software Maestro 7th ML Study.
 
@@ -29,15 +28,15 @@ Software Maestro 7th ML Study.
 Hypothesis란, 함수와 비슷한 개념 (매핑, 예측)이다.
 Hypothesis h는 다음과 같이 계산할 수 있다.
 
-$h(\theta) = \theta_0 + \theta_1x$
+![](http://mathurl.com/gsgqwja.png)
 
-여기에서 $h(\theta)$는 결과 값, $\theta$는 가중치를 의미하며,
+여기에서 ![](http://mathurl.com/hb6d59m.png)는 결과 값, ![](http://mathurl.com/3y5zgdu.png)는 가중치를 의미하며,
 예측 값 - 실제 값 = 0 이면 완벽한 모델링이다.
 그래서 기울기 계산(미분 값)을 통해 계속 0으로 가까워지도록 해야 한다.
-아이디어는 $\theta_0$과 $\theta_1$을 조절하여 $h(\theta)$가 함수 (x,y)에서 실제 결과 값인 y에 가까워져야 하는 것이다.
+아이디어는 ![](http://mathurl.com/3y5zgdu.png)를 조절하여 ![](http://mathurl.com/hb6d59m.png)가 함수 (x,y)에서 실제 결과 값인 y에 가까워져야 하는 것이다.
 Cost Function 또는 Squred Error Function J의 계산은 다음과 같다.
 
-$J(\theta_0, \theta_1) = \frac{1}{2m} \sum_{i=1}^{m} (h_\theta(x^i) - y^i)^2$
+![](http://mathurl.com/ju2tcf8)
 
 ```
 위의 수식에서 왜 제곱을 할까?
