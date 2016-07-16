@@ -36,7 +36,7 @@ Hypothesis h는 다음과 같이 계산할 수 있다.
 아이디어는 ![](http://mathurl.com/3y5zgdu.png)를 조절하여 ![](http://mathurl.com/hb6d59m.png)가 함수 (x,y)에서 실제 결과 값인 y에 가까워져야 하는 것이다.
 Cost Function 또는 Squred Error Function J의 계산은 다음과 같다.
 
-![](http://mathurl.com/ju2tcf8)
+![](http://mathurl.com/ju2tcf8.png)
 
 ```
 위의 수식에서 왜 제곱을 할까?
